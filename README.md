@@ -1,3 +1,24 @@
+# AI Commerce Store Spy — Free Koala Inspector / PPSPY Alternative ($0/mo)
+
+![AI Commerce Store Spy](assets/hero-preview.jpg)
+
+Stop paying **\$99/mo** to spy on competitor Shopify stores. Paste any **Shopify, WooCommerce, BigCommerce, Squarespace, PrestaShop, or Wix** URL into our obsidian dark-mode Web UI and pull their full product catalog, prices, variants, photos, and 1-click CSV export for **\$0/mo**.
+
+### 60-Second Setup (1-Prompt Claude Code / Antigravity / Cursor)
+> *"Clone `https://github.com/utopis/shopify-spy` and run `./start.sh` so I can open the dark-mode Store Spy UI in my browser."*
+
+### Or 1-Command Terminal Launch
+```bash
+git clone https://github.com/utopis/shopify-spy.git
+cd shopify-spy
+chmod +x start.sh && ./start.sh
+```
+Opens automatically at **`http://localhost:8766`**.
+
+👉 Built & reskinned by the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)** (MIT License, forked from `ndgigliotti/shopify-spy`).
+
+---
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndgigliotti/shopify-spy/master/assets/icon-dark.svg">
